@@ -7,8 +7,8 @@
   <title>Crown and Banner — 1000 AD</title>
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <link rel="manifest" href="./manifest.webmanifest" />
-  <script type="module" crossorigin src="./assets/index-DTn5S9fX.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-D6F2aIlw.css">
+  <script type="module" crossorigin src="./assets/index-DVoT7K6s.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DwknNZRn.css">
 </head>
 <body>
   <div id="app">
@@ -24,7 +24,7 @@
           <button id="btnContinue" class="cb-btn lg" style="display:none">Continue Campaign</button>
           <button id="btnQuickSkirmish" class="cb-btn crimson lg">Quick Skirmish (3D Battle)</button>
         </div>
-        <div class="cb-version">v1.0.0 · Desktop &amp; Mobile Landscape</div>
+        <div class="cb-version">v1.1.0 · Desktop &amp; Mobile Landscape</div>
       </div>
     </section>
 
@@ -139,6 +139,16 @@
 
       <aside id="squadCard" class="cb-squad-card"></aside>
 
+      <div id="movePreviewBar" class="cb-preview-bar" style="display:none" aria-live="polite">
+        <span id="previewLabel" class="cb-preview-label">Move &amp; Face</span>
+        <div class="cb-preview-btns">
+          <button id="btnFaceLeft" class="cb-btn sm" title="Turn facing left">◀ Face</button>
+          <button id="btnFaceRight" class="cb-btn sm" title="Turn facing right">Face ▶</button>
+          <button id="btnConfirmPreview" class="cb-btn gold">✓ Confirm Move</button>
+          <button id="btnCancelPreview" class="cb-btn crimson sm">✕ Cancel</button>
+        </div>
+      </div>
+
       <div id="battleActions" class="cb-battle-actions">
         <div class="cb-form-row" id="formBtns">
           <button class="cb-fbtn" data-form="line">▬ Line</button>
@@ -174,6 +184,16 @@
     </section>
 
     <div id="toastWrap" class="cb-toasts"></div>
+
+  <!-- LANDSCAPE ROTATION PROMPT (touch phones held in portrait only) -->
+  <div id="rotateOverlay" role="dialog" aria-label="Rotate device to landscape">
+    <div class="cb-rotate-card">
+      <div class="cb-rotate-icon" aria-hidden="true">📱</div>
+      <h2>Rotate Device to Landscape</h2>
+      <p>Crown &amp; Banner is best commanded sideways — turn your phone for the full battlefield.</p>
+      <button id="btnContinuePortrait" class="cb-btn sm">Continue in Portrait</button>
+    </div>
+  </div>
   </div>
 </body>
 </html>
