@@ -7,8 +7,8 @@
   <title>Crown and Banner — 1000 AD</title>
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <link rel="manifest" href="./manifest.webmanifest" />
-  <script type="module" crossorigin src="./assets/index-C-lCxDPi.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-C_Q5i6kn.css">
+  <script type="module" crossorigin src="./assets/index-BhrzEH69.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D6f90fqe.css">
 </head>
 <body>
   <div id="app">
@@ -25,7 +25,7 @@
           <button id="btnContinue" class="cb-btn lg" style="display:none">Continue Campaign</button>
           <button id="btnQuickSkirmish" class="cb-btn crimson lg">Quick Skirmish (3D Battle)</button>
         </div>
-        <div class="cb-version">v1.4.0 · Desktop &amp; Mobile Landscape</div>
+        <div class="cb-version">v2.0.0 · Desktop &amp; Mobile Landscape</div>
       </div>
     </section>
 
@@ -148,6 +148,7 @@
         <div class="cb-tb-left">
           <strong id="btlTitle">Field Battle</strong>
           <span id="btlTurnBadge" class="cb-turn-pill">Turn 1 · Your Phase</span>
+          <span id="btlSiegeBadge" class="cb-siege-pill" style="display:none">🏰 Gate 100%</span>
         </div>
         <div class="cb-strength-wrap">
           <span id="btlPlayerCnt" class="cb-str-num ally">78</span>
@@ -183,6 +184,7 @@
           <button class="cb-fbtn" data-form="loose">⋯ Loose</button>
         </div>
         <div class="cb-act-row">
+          <button id="btnGateAction" class="cb-btn sm gold" style="display:none">🪵 Smash Gate</button>
           <button id="btnRallyCry" class="cb-btn sm" style="display:none">🎺 Rally Cry</button>
           <button id="btnNextSquad" class="cb-btn sm">Next Squad</button>
           <button id="btnEndTurn" class="cb-btn gold">End Turn ▸</button>
@@ -193,6 +195,7 @@
     <!-- COURT EVENT & BATTLE RESULT MODALS -->
     <section id="eventModal" class="cb-modal" style="display:none">
       <div class="cb-modal-box">
+        <div id="evEraBadge" class="cb-ev-era" style="display:none"></div>
         <div class="cb-modal-head"><h2 id="evTitle">Court Event</h2></div>
         <p id="evText" class="cb-ev-text"></p>
         <div id="evChoices" class="cb-ev-choices"></div>
