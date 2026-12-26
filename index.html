@@ -7,8 +7,8 @@
   <title>Crown and Banner — 1000 AD</title>
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <link rel="manifest" href="./manifest.webmanifest" />
-  <script type="module" crossorigin src="./assets/index--7wU9tP1.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CH8Gd-ho.css">
+  <script type="module" crossorigin src="./assets/index-C-lCxDPi.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C_Q5i6kn.css">
 </head>
 <body>
   <div id="app">
@@ -21,10 +21,11 @@
         <p class="cb-tagline">Rule a medieval dynasty across Afro-Eurasia. Command gridless 3D turn-based warbands.</p>
         <div class="cb-title-btns">
           <button id="btnNewCampaign" class="cb-btn gold lg">New Campaign (1000 AD)</button>
+          <button id="btnCustomKingdomTitle" class="cb-btn custom lg">⚔ Build Custom Kingdom</button>
           <button id="btnContinue" class="cb-btn lg" style="display:none">Continue Campaign</button>
           <button id="btnQuickSkirmish" class="cb-btn crimson lg">Quick Skirmish (3D Battle)</button>
         </div>
-        <div class="cb-version">v1.3.0 · Desktop &amp; Mobile Landscape</div>
+        <div class="cb-version">v1.4.0 · Desktop &amp; Mobile Landscape</div>
       </div>
     </section>
 
@@ -39,9 +40,32 @@
             <button class="cb-tab" data-region="Africa">Iberia &amp; Africa</button>
             <button class="cb-tab" data-region="Asia">Middle East &amp; Asia</button>
           </div>
+          <button id="btnCustomKingdom" class="cb-btn custom sm">⚔ Build Custom Kingdom</button>
           <button id="btnClosePicker" class="cb-icon-btn">✕</button>
         </div>
         <div id="realmGrid" class="cb-realm-grid"></div>
+      </div>
+    </section>
+
+    <!-- v1.4 CUSTOM KINGDOM CREATOR -->
+    <section id="customCreator" class="cb-modal" style="display:none" role="dialog" aria-label="Build Your Own Kingdom">
+      <div class="cb-modal-box cb-custom-box">
+        <div class="cb-modal-head cb-custom-head">
+          <h2>⚔ Build Your Own Kingdom</h2>
+          <div class="cb-custom-head-btns">
+            <button id="btnCustomRandom" class="cb-btn sm">🎲 Randomize</button>
+            <button id="btnCustomBack" class="cb-btn sm">◂ Back</button>
+            <button id="btnCloseCustom" class="cb-icon-btn" aria-label="Close">✕</button>
+          </div>
+        </div>
+        <div class="cb-custom-body">
+          <aside id="customPreview" class="cb-custom-preview"></aside>
+          <div id="customForm" class="cb-custom-form"></div>
+        </div>
+        <div class="cb-modal-foot cb-custom-foot">
+          <span id="customFootNote" class="cb-custom-foot-note"></span>
+          <button id="btnStartCustom" class="cb-btn gold lg">♛ Found Kingdom &amp; Start Campaign</button>
+        </div>
       </div>
     </section>
 
