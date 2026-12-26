@@ -1,0 +1,18 @@
+{
+  "name": "Crown and Banner",
+  "short_name": "Crown & Banner",
+  "description": "1000 AD medieval Afro-Eurasia dynasty grand strategy & gridless 3D turn-based tactical battles.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#12100d",
+  "theme_color": "#1a1510",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
