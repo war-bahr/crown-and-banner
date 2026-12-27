@@ -7,8 +7,8 @@
   <title>Crown and Banner — 1000 AD</title>
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <link rel="manifest" href="./manifest.webmanifest" />
-  <script type="module" crossorigin src="./assets/index-DzD8SPUv.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CxYSzhk6.css">
+  <script type="module" crossorigin src="./assets/index-BCRas-79.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-C__mmB8u.css">
 </head>
 <body>
   <div id="app">
@@ -25,7 +25,7 @@
           <button id="btnContinue" class="cb-btn lg" style="display:none">Continue Campaign</button>
           <button id="btnQuickSkirmish" class="cb-btn crimson lg">Quick Skirmish (3D Battle)</button>
         </div>
-        <div class="cb-version">v4.0.0 · Desktop &amp; Mobile Landscape</div>
+        <div class="cb-version">v5.0.0 · Desktop &amp; Mobile Landscape</div>
       </div>
     </section>
 
@@ -100,6 +100,7 @@
           <span class="cb-stat stress" title="Ruler Stress">💢 <b id="hudStress">12</b></span>
         </div>
         <div class="cb-tb-time">
+          <button id="hudSeason" class="cb-season-pill winter" title="Deep Winter">❄️ Winter</button>
           <span id="hudDate" class="cb-date">Jan 1, 1000 AD</span>
           <div class="cb-speed-grp">
             <button class="cb-spd" data-spd="0">⏸</button>
@@ -109,6 +110,8 @@
           </div>
         </div>
       </header>
+
+      <div id="seasonPopover" class="cb-season-popover" style="display:none" role="dialog" aria-label="Season Effects"></div>
 
       <div id="mapZoomBtns" class="cb-map-zoom">
         <button id="btnZoomIn" class="cb-icon-btn" title="Zoom In">+</button>
@@ -149,6 +152,7 @@
           <strong id="btlTitle">Field Battle</strong>
           <span id="btlTurnBadge" class="cb-turn-pill">Turn 1 · Your Phase</span>
           <span id="btlSiegeBadge" class="cb-siege-pill" style="display:none">🏰 Gate 100%</span>
+          <span id="btlWeatherBadge" class="cb-weather-pill" title="Clear Skies">☀️ Clear</span>
         </div>
         <div class="cb-strength-wrap">
           <span id="btlPlayerCnt" class="cb-str-num ally">78</span>
@@ -164,6 +168,14 @@
         </div>
       </header>
 
+      <div id="duelBanner" class="cb-duel-banner" style="display:none">
+        <span id="duelBannerText">⚔️ Challenge Enemy Commander to a 1v1 Duel!</span>
+        <div class="cb-duel-banner-btns">
+          <button id="btnStartDuel" class="cb-btn gold sm">⚔ Fight Duel</button>
+          <button id="btnSkipDuel" class="cb-btn sm">Skip</button>
+        </div>
+      </div>
+
       <aside id="squadCard" class="cb-squad-card"></aside>
 
       <div id="movePreviewBar" class="cb-preview-bar" style="display:none" aria-live="polite">
@@ -177,6 +189,11 @@
       </div>
 
       <div id="battleActions" class="cb-battle-actions">
+        <div class="cb-cmd-row" id="cmdAbilityBar">
+          <button class="cb-cbtn" data-ability="rally_horn" id="btnCmdRally" title="Rally Horn: +22% morale &amp; clear wavering (CD 3t)">📯 Rally</button>
+          <button class="cb-cbtn" data-ability="inspiring_charge" id="btnCmdCharge" title="Inspiring Charge: +35% melee atk &amp; +25% move (CD 3t)">⚡ Charge</button>
+          <button class="cb-cbtn" data-ability="volley_fire" id="btnCmdVolley" title="Volley Fire: Concentrated barrage on enemy (CD 3t)">🏹 Volley</button>
+        </div>
         <div class="cb-form-row" id="formBtns">
           <button class="cb-fbtn" data-form="line">▬ Line</button>
           <button class="cb-fbtn" data-form="shield_wall">🛡 Shield Wall</button>
@@ -207,6 +224,14 @@
         <div id="tournBadge" class="cb-ev-era">🏆 GRAND TOURNAMENT</div>
         <div class="cb-modal-head"><h2 id="tournTitle">Grand Tournament</h2></div>
         <div id="tournBody" class="cb-tourn-body"></div>
+      </div>
+    </section>
+
+    <section id="duelModal" class="cb-modal" style="display:none">
+      <div class="cb-modal-box cb-duel-box">
+        <div id="duelBadge" class="cb-ev-era">⚔️ 1v1 CHAMPION DUEL</div>
+        <div class="cb-modal-head"><h2 id="duelTitle">Pre-Battle Champion Duel</h2></div>
+        <div id="duelBody" class="cb-duel-body"></div>
       </div>
     </section>
 
