@@ -1,9 +1,9 @@
 /* Crown and Banner offline shell. Bump CACHE when shipping a new build. */
-const CACHE = 'crown-and-banner-v2-3-0';
+const CACHE = 'crown-and-banner-v3-0-0';
 const ASSETS = [
   "./",
-  "./assets/index-DCG6x_2z.css",
-  "./assets/index-DtUUI4qj.js",
+  "./assets/index-By6IiqXt.js",
+  "./assets/index-DengDYeq.css",
   "./favicon.svg",
   "./index.html",
   "./manifest.webmanifest"
