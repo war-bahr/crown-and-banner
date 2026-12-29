@@ -7,8 +7,8 @@
   <title>Crown and Banner — 1000 AD</title>
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <link rel="manifest" href="./manifest.webmanifest" />
-  <script type="module" crossorigin src="./assets/index-DJK9w9J5.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DgzhHPEn.css">
+  <script type="module" crossorigin src="./assets/index-B4Gu5H6n.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BqqraAv3.css">
 </head>
 <body>
   <div id="app">
@@ -119,7 +119,7 @@
         </nav>
       </div>
 
-      <div id="menuVersion" class="cb-version">v5.1.0</div>
+      <div id="menuVersion" class="cb-version">v5.2.0</div>
     </section>
 
     <!-- REALM PICKER MODAL -->
@@ -132,6 +132,7 @@
             <button class="cb-tab" data-region="Europe">Europe</button>
             <button class="cb-tab" data-region="Africa">Iberia &amp; Africa</button>
             <button class="cb-tab" data-region="Asia">Middle East &amp; Asia</button>
+            <button class="cb-tab" data-region="My Kingdoms">My Kingdoms</button>
           </div>
           <button id="btnCustomKingdom" class="cb-btn custom sm">⚔ Build Custom Kingdom</button>
           <button id="btnClosePicker" class="cb-icon-btn">✕</button>
@@ -147,8 +148,9 @@
     <section id="customCreator" class="cb-modal" style="display:none" role="dialog" aria-label="Build Your Own Kingdom">
       <div class="cb-modal-box cb-custom-box">
         <div class="cb-modal-head cb-custom-head">
-          <h2>⚔ Build Your Own Kingdom</h2>
+          <h2 id="customCreatorTitle">⚔ Build Your Own Kingdom</h2>
           <div class="cb-custom-head-btns">
+            <button id="btnMyKingdoms" class="cb-btn sm custom">My Kingdoms</button>
             <button id="btnCustomRandom" class="cb-btn sm">🎲 Randomize</button>
             <button id="btnCustomBack" class="cb-btn sm">◂ Back</button>
             <button id="btnCloseCustom" class="cb-icon-btn" aria-label="Close">✕</button>
@@ -160,6 +162,8 @@
         </div>
         <div class="cb-modal-foot cb-custom-foot">
           <span id="customFootNote" class="cb-custom-foot-note"></span>
+          <button id="btnSaveCustom" class="cb-btn lg">Save Kingdom</button>
+          <button id="btnSaveCustomNew" class="cb-btn" style="display:none">Save as New</button>
           <button id="btnStartCustom" class="cb-btn gold lg">♛ Found Kingdom &amp; Start Campaign</button>
         </div>
       </div>
